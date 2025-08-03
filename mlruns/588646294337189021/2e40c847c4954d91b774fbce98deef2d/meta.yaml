@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/TGD214/Downloads/MLOps/Assignment/mlruns/588646294337189021/2e40c847c4954d91b774fbce98deef2d/artifacts
+end_time: 1754199370251
+entry_point_name: ''
+experiment_id: '588646294337189021'
+lifecycle_stage: active
+run_id: 2e40c847c4954d91b774fbce98deef2d
+run_name: ridge_regression_alpha_1.0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754199366068
+status: 3
+tags: []
+user_id: TGD214

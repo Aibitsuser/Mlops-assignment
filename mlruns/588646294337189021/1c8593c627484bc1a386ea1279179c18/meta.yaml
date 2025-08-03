@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/TGD214/Downloads/MLOps/Assignment/mlruns/588646294337189021/1c8593c627484bc1a386ea1279179c18/artifacts
+end_time: 1754199378697
+entry_point_name: ''
+experiment_id: '588646294337189021'
+lifecycle_stage: active
+run_id: 1c8593c627484bc1a386ea1279179c18
+run_name: lasso_regression_alpha_0.01
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754199374416
+status: 3
+tags: []
+user_id: TGD214

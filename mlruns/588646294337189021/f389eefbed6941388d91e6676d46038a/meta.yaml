@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/TGD214/Downloads/MLOps/Assignment/mlruns/588646294337189021/f389eefbed6941388d91e6676d46038a/artifacts
+end_time: 1754199436535
+entry_point_name: ''
+experiment_id: '588646294337189021'
+lifecycle_stage: active
+run_id: f389eefbed6941388d91e6676d46038a
+run_name: random_forest_estimators_100_depth_10
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754199424662
+status: 3
+tags: []
+user_id: TGD214

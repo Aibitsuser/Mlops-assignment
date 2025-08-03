@@ -1,0 +1,67 @@
+# Configuration file for California Housing Regression Project
+
+# Data parameters
+data:
+  test_size: 0.2
+  random_state: 42
+  target_column: "target"
+  
+# Model parameters
+models:
+  linear_regression:
+    name: "Linear Regression"
+    params: {}
+  
+  ridge_regression:
+    name: "Ridge Regression"
+    params:
+      alpha: 1.0
+  
+  lasso_regression:
+    name: "Lasso Regression"
+    params:
+      alpha: 0.1
+  
+  random_forest:
+    name: "Random Forest"
+    params:
+      n_estimators: 100
+      random_state: 42
+      max_depth: 10
+  
+  svr:
+    name: "SVR"
+    params:
+      kernel: "rbf"
+      C: 1.0
+      gamma: "scale"
+
+# Evaluation metrics
+evaluation:
+  metrics:
+    - "mse"
+    - "rmse"
+    - "mae"
+    - "r2"
+
+# File paths
+paths:
+  data:
+    raw: "data/raw"
+    processed: "data/processed"
+  models: "models"
+  figures: "notebooks/figures"
+  notebooks: "notebooks"
+
+# Visualization settings
+visualization:
+  figure_size: [12, 8]
+  dpi: 300
+  style: "default"
+  color_palette: "husl"
+
+# DVC settings (optional)
+dvc:
+  enabled: false
+  remote: ""
+  data_dir: "data" 

@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/TGD214/Downloads/MLOps/Assignment/mlruns/588646294337189021/eae7bd5e62ad4c7c8c1ed950fce973a4/artifacts
+end_time: 1754199401522
+entry_point_name: ''
+experiment_id: '588646294337189021'
+lifecycle_stage: active
+run_id: eae7bd5e62ad4c7c8c1ed950fce973a4
+run_name: decision_tree_depth_15
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754199397048
+status: 3
+tags: []
+user_id: TGD214

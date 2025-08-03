@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Users/TGD214/Downloads/MLOps/Assignment/mlruns/588646294337189021/83f8446e6c334239a29f824c10b11d12/artifacts
+end_time: 1754199616275
+entry_point_name: ''
+experiment_id: '588646294337189021'
+lifecycle_stage: active
+run_id: 83f8446e6c334239a29f824c10b11d12
+run_name: svr_C_10.0_gamma_auto
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1754199587695
+status: 3
+tags: []
+user_id: TGD214
